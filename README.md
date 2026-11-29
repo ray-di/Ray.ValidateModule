@@ -1,5 +1,7 @@
 # Ray.ValidateModule
 
+> **Deprecated.** This package is no longer maintained. It reads Doctrine annotations (`@Valid`, `@OnValidate`, `@OnFailure`), not PHP 8 attributes. For validation in BEAR.Sunday, use JSON Schema: https://bearsunday.github.io/manuals/1.0/en/validation.html
+
 [![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/ray-di/Ray.ValidateModule/badges/quality-score.png?b=1.x)](https://scrutinizer-ci.com/g/ray-di/Ray.ValidateModule/?branch=1.x)
 [![Code Coverage](https://scrutinizer-ci.com/g/ray-di/Ray.ValidateModule/badges/coverage.png?b=1.x)](https://scrutinizer-ci.com/g/ray-di/Ray.ValidateModule/?branch=1.x)
 [![Build Status](https://scrutinizer-ci.com/g/ray-di/Ray.ValidateModule/badges/build.png?b=1.x)](https://scrutinizer-ci.com/g/ray-di/Ray.ValidateModule/build-status/1.x)
